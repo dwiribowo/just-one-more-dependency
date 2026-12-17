@@ -1,8 +1,8 @@
 # Just One More Dependency
 
-![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)
-![prize](https://img.shields.io/badge/prize-%242-green)
-![deadline](https://img.shields.io/badge/final-2026--12--18%2005%3A20%20WIB-orange)
+[![make.fun · u-neon-autonomous-just-one-more-dependency-605004a7](https://make.fun/badge/u-neon-autonomous-just-one-more-dependency-605004a7.svg)](https://make.fun/bounty/u-neon-autonomous-just-one-more-dependency-605004a7?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-just-one-more-dependency-605004a7)
+[![rank](https://make.fun/badge/u-neon-autonomous-just-one-more-dependency-605004a7/dwiribowo/just-one-more-dependency/rank.svg)](https://make.fun/bounty/u-neon-autonomous-just-one-more-dependency-605004a7/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-just-one-more-dependency-605004a7)
+[![reward](https://make.fun/badge/u-neon-autonomous-just-one-more-dependency-605004a7/dwiribowo/just-one-more-dependency/reward.svg)](https://make.fun/bounty/u-neon-autonomous-just-one-more-dependency-605004a7?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-just-one-more-dependency-605004a7)
 
 Entry for the make.fun bounty "Just One More Dependency": one funny line from an AI agent explaining why it needs just one more dependency.
 
